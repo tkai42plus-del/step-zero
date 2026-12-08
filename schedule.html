@@ -80,50 +80,6 @@
       opacity: 0.75;
     }
 
-    /* 特別イベント日：10/23 パーティー用スタイル (★) */
-    td.party-day {
-      background-color: #fff2ac !important;
-      color: #b30000 !important;
-      font-weight: bold;
-      position: relative;
-    }
-    td.party-day::after {
-      content: "★";
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 1.6rem;
-      color: #d4af37;
-      font-weight: bold;
-    }
-
-    /* パーティー注釈エリア（開催報告用に変更） */
-    .party-note {
-      background: linear-gradient(135deg, #fff9e6, #fff0c2);
-      border: 2px solid #d4af37;
-      border-radius: 8px;
-      padding: 15px 20px;
-      margin-top: 20px;
-      text-align: center;
-    }
-    .party-note p {
-      color: #800020;
-      font-weight: bold;
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-    .party-note a {
-      display: inline-block;
-      background: #800020;
-      color: #fff;
-      padding: 8px 18px;
-      border-radius: 20px;
-      text-decoration: none;
-      font-size: 0.9rem;
-      transition: background 0.3s;
-    }
-    .party-note a:hover { background: #d4af37; }
-
     .back-btn {
       display: block;
       width: 200px;
@@ -154,42 +110,6 @@
     </div>
 
     <div class="calendar-grid">
-      <!-- 10月 -->
-      <div class="calendar-card">
-        <div class="calendar-title">令和8年 10月</div>
-        <table>
-          <thead><tr><th class="sun">日</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th class="sat">土</th></tr></thead>
-          <tbody>
-            <tr><td></td><td></td><td></td><td></td><td>1</td><td class="active">2</td><td class="sat">3</td></tr>
-            <tr><td class="sun active">4</td><td>5</td><td>6</td><td>7</td><td>8</td><td class="active">9</td><td class="sat">10</td></tr>
-            <tr><td class="sun">11</td><td>12</td><td>13</td><td>14</td><td>15</td><td class="active">16</td><td class="sat">17</td></tr>
-            <tr><td class="sun">18</td><td>19</td><td>20</td><td>21</td><td>22</td><td class="party-day">23</td><td class="sat">24</td></tr>
-            <tr><td class="sun">25</td><td>26</td><td>27</td><td>28</td><td>29</td><td class="active">30</td><td class="sat">31</td></tr>
-          </tbody>
-        </table>
-        
-        <!-- 注釈エリア（開催報告へのリンクに変更） -->
-        <div class="party-note">
-          <p>★ 10月23日(金) 28周年記念ダンスパーティーは盛大に終了しました！</p>
-          <a href="party28th.html">28周年記念パーティー開催報告はこちら ➔</a>
-        </div>
-      </div>
-
-      <!-- 11月 -->
-      <div class="calendar-card">
-        <div class="calendar-title">令和8年 11月</div>
-        <table>
-          <thead><tr><th class="sun">日</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th class="sat">土</th></tr></thead>
-          <tbody>
-            <tr><td class="sun active">1</td><td>2</td><td>3</td><td>4</td><td>5</td><td class="active">6</td><td class="sat">7</td></tr>
-            <tr><td class="sun">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td class="active">13</td><td class="sat">14</td></tr>
-            <tr><td class="sun">15</td><td>16</td><td>17</td><td>18</td><td>19</td><td class="active">20</td><td class="sat">21</td></tr>
-            <tr><td class="sun">22</td><td>23</td><td>24</td><td>25</td><td>26</td><td class="active">27</td><td class="sat">28</td></tr>
-            <tr><td class="sun">29</td><td>30</td><td></td><td></td><td></td><td></td><td></td></tr>
-          </tbody>
-        </table>
-      </div>
-
       <!-- 12月 -->
       <div class="calendar-card">
         <div class="calendar-title">令和8年 12月</div>
@@ -217,6 +137,36 @@
             <tr><td class="sun active">17</td><td>18</td><td>19</td><td>20</td><td>21</td><td class="active">22</td><td class="sat">23</td></tr>
             <tr><td class="sun">24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td class="sat">30</td></tr>
             <tr><td class="sun">31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 2月 -->
+      <div class="calendar-card">
+        <div class="calendar-title">令和9年 2月</div>
+        <table>
+          <thead><tr><th class="sun">日</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th class="sat">土</th></tr></thead>
+          <tbody>
+            <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td class="active">5</td><td class="sat">6</td></tr>
+            <tr><td class="sun active">7</td><td>8</td><td>9</td><td>10</td><td>11</td><td class="active">12</td><td class="sat">13</td></tr>
+            <tr><td class="sun">14</td><td>15</td><td>16</td><td>17</td><td>18</td><td class="active">19</td><td class="sat">20</td></tr>
+            <tr><td class="sun">21</td><td>22</td><td>23</td><td>24</td><td>25</td><td class="active">26</td><td class="sat">27</td></tr>
+            <tr><td class="sun">28</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3月 -->
+      <div class="calendar-card">
+        <div class="calendar-title">令和9年 3月</div>
+        <table>
+          <thead><tr><th class="sun">日</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th class="sat">土</th></tr></thead>
+          <tbody>
+            <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td class="active">5</td><td class="sat">6</td></tr>
+            <tr><td class="sun">7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td class="sat">13</td></tr>
+            <tr><td class="sun active">14</td><td>15</td><td>16</td><td>17</td><td>18</td><td class="active">19</td><td class="sat">20</td></tr>
+            <tr><td class="sun">21</td><td>22</td><td>23</td><td>24</td><td>25</td><td class="active">26</td><td class="sat">27</td></tr>
+            <tr><td class="sun">28</td><td>29</td><td>30</td><td>31</td><td></td><td></td><td></td></tr>
           </tbody>
         </table>
       </div>
